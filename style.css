@@ -1,0 +1,63 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: black;
+    color: white;
+}
+
+header {
+    background-color: #1a1b28;
+    padding: 10px;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+}
+
+button {
+    background-color: #6842ff;
+    color: white;
+    border-radius: 30px;
+    border-style: none;
+    width: 5vw;
+    height: 5dvh;
+    font-weight: 800;
+}
+
+#searchBtn {
+    background-color: #373952;
+    color: #aaadbe;
+    border-radius: 30px;
+    border-style: none;
+    padding: 0 20px;
+    width: 30vw;
+}
+
+section {
+    padding: 0 20px;
+}
+
+a {
+    text-decoration: none;
+    color: white;
+    font-size: 20px;
+}
+
+.title {
+    margin: 20px 0 50px 0;
+}
+
+.games {
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    gap: 10px;
+}
+
+#imageGame:hover {
+    border: 2px solid #6842ff;
+}
