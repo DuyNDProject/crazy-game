@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <div class="login-container">
+        <div class="login-html" id="loginHtml">
+            <a href="index.html" class="backIndex">&#8592; Back</a>
+            <h1>Welcome back</h1>
+            <p class="textLogin">Log in to continue</p>
+            <hr>
+            <input type="text" name="username" id="loginUsername" class="inputBtn" placeholder="Your username...">
+            <input type="password" name="password" id="loginPassword" class="inputBtn" placeholder="Your password...">
+            <button class="postLogin" id="postLogin">LOG IN</button>
+            <hr>
+            <p class="textSignup">Don't have an account?
+                <b id="signupBtn">Sign up</b>
+            </p>
+        </div>
+
+        <div class="signup-html" id="signupHtml">
+            <a href="index.html" class="backIndex">&#8592; Back</a>
+            <h1>Welcome to Crazy Games</h1>
+            <p class="textLogin">Sign up to start</p>
+            <hr>
+            <input type="text" name="username" id="signupUsername" class="inputBtn" placeholder="Your username...">
+            <input type="password" name="password" id="signupPassword" class="inputBtn" placeholder="Your password...">
+            <button class="postSignup" id="postSignup">SIGN UP</button>
+            <hr>
+            <p class="textSignup">Already have an account?
+                <b id="loginBtn">Log in</b>
+            </p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Game Detail</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body>
+    <div class="container">
+        <header>
+            <nav>
+                <div class="firstNav">
+                    <i class="fa-solid fa-bars" id="barIcon"></i>
+                    <a href="index.html">
+                        <img src="https://www.crazygames.com/images/logo/logo-ziggy.svg" alt="" class="imgLogo">
+                    </a>
+                    <a href="index.html" class="sideText">
+                        <img src="https://www.crazygames.com/images/logo/logo-text.svg" alt="" class="textLogo">
+                    </a>
+                </div>
+                <input type="search" name="" id="searchBtn" placeholder="Search games and categories">
+                <div class="endNav">
+                    <i class="fa-solid fa-magnifying-glass" id="searchIcon"></i>
+                    <button class="loginIndex" id="loginUser">
+                        <a href="login.html" id="loginText">Log in</a>
+                    </button>
+                </div>
+            </nav>
+
+            <div class="userAction" id="userAction">
+                <div class="sideUser">
+                    <i class="fa-solid fa-file"></i>
+                    <a href="game.html">Game management</a>
+                </div>
+                <div class="sideUser">
+                    <i class="fa-solid fa-arrow-right-from-bracket"></i>
+                    <a href="#" onclick="logout()">Log out</a>
+                </div>
+            </div>
+        </header>
+
+        <div class="content">
+            <aside>
+                <div class="sideItem">
+                    <img src="https://imgs.crazygames.com/icon/Home.svg" alt="" class="iconBar">
+                    <a href="" class="sideText">Home</a>
+                </div>
+                <div class="sideItem">
+                    <img src="https://imgs.crazygames.com/icon/Recent.svg" alt="" class="iconBar">
+                    <a href="" class="sideText">Recently</a>
+                </div>
+                <div class="sideItem">
+                    <img src="https://imgs.crazygames.com/icon/New.svg" alt="" class="iconBar">
+                    <a href="" class="sideText">New</a>
+                </div>
+                <div class="sideItem">
+                    <img src="https://imgs.crazygames.com/icon/Trending.svg" alt="" class="iconBar">
+                    <a href="" class="sideText">Popular</a>
+                </div>
+                <div class="sideItem">
+                    <img src="https://imgs.crazygames.com/icon/Multiplayer.svg" alt="" class="iconBar">
+                    <a href="" class="sideText">Multiplayer</a>
+                </div>
+                <hr>
+                <div id="sideGameContainer"></div>
+            </aside>
+
+            <div class="detail-container" id="gameInfo">
+
+                <div class="game-header">
+                    <img id="detailAvatar" class="detail-avatar">
+                    <div class="game-meta">
+                        <h1 id="detailName"></h1>
+                        <p id="detailDescription"></p>
+
+                        <div class="game-stats">
+                            <span>🎮 Played: <b id="detailPlayCount">0</b></span>
+                        </div>
+
+                        <div class="reaction">
+                            <button id="likeBtn" class="reaction-btn like-btn">
+                                👍 Like (<span id="likeCount">0</span>)
+                            </button>
+
+                            <button id="dislikeBtn" class="reaction-btn dislike-btn">
+                                👎 Dislike (<span id="dislikeCount">0</span>)
+                            </button>
+                        </div>
+
+                        <button id="playBtn" class="play-btn">Play Game</button>
+                    </div>
+                </div>
+
+                <hr class="divider">
+
+                <!-- COMMENT SECTION -->
+                <div class="comment-section">
+                    <h3>💬 Comments</h3>
+
+                    <div id="commentList" class="comment-list"></div>
+
+                    <div id="commentForm" class="comment-form">
+                        <textarea id="commentInput" placeholder="Write a comment..."></textarea>
+                        <button id="postCommentBtn">Post Comment</button>
+                    </div>
+                </div>
+
+            </div>
+
+            <iframe id="gameFrame"></iframe>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

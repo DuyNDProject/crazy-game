@@ -7,35 +7,197 @@
 body {
     background-color: black;
     color: white;
+    font-family: "Nunito", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: weight;
+    font-style: normal;
+}
+
+input[type="search"]:focus {
+    outline: 1px solid #6842ff;
+}
+
+aside {
+    padding: 10px;
+    border-right: 1px solid #28293d;
+}
+
+aside a {
+    display: block;
+}
+
+aside hr {
+    margin-bottom: 10px;
+}
+
+aside.collapse .sideText {
+    display: none;
+}
+
+.imgLogo {
+    width: 32px;
+    height: 32px;
+}
+
+.textLogo {
+    width: 60px;
+}
+
+.sideItem {
+    display: flex;
+    align-items: center;
+    margin-bottom: 10px;
+}
+
+.sideItem a {
+    font-size: 16px;
+    margin-left: 10px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.iconBar {
+    width: 20px;
+    height: 20px;
+}
+
+.sideText:hover {
+    opacity: 0.6;
 }
 
 header {
     background-color: #1a1b28;
-    padding: 10px;
+    position: relative;
+    z-index: 1;
 }
 
 nav {
     display: flex;
     justify-content: space-between;
+    align-items: center;
+    padding: 15px;
+    gap: 50px;
+    height: 70px;
 }
 
-button {
+.firstNav {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.firstNav img,
+.firstNav i {
+    display: block;
+}
+
+#barIcon {
+    font-size: 25px;
+}
+
+#searchIcon {
+    display: none;
+}
+
+input {
+    color: white;
+}
+
+input:focus {
+    color: white;
+}
+
+.detail-container {
+    max-width: 900px;
+    margin: 40px auto;
+    text-align: center;
+}
+
+.detail-container img {
+    width: 200px;
+    border-radius: 12px;
+}
+
+.reaction button {
+    padding: 10px 20px;
+    margin: 10px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.active-like {
+    background-color: #4CAF50;
+    color: white;
+}
+
+.active-dislike {
+    background-color: #f44336;
+    color: white;
+}
+
+#playBtn {
+    padding: 12px 30px;
+    font-size: 18px;
+    margin-top: 20px;
+    cursor: pointer;
+}
+
+#gameFrame {
+    width: 100%;
+    height: calc(100dvh - 70px);
+    border: none;
+    display: none;
+}
+
+#gameFrame.collapse {
+    width: calc(100vw - 56px);
+}
+
+.loginIndex {
     background-color: #6842ff;
     color: white;
     border-radius: 30px;
     border-style: none;
-    width: 5vw;
+    width: 6vw;
     height: 5dvh;
     font-weight: 800;
+}
+
+.loginIndex a {
+    font-size: 16px;
 }
 
 #searchBtn {
     background-color: #373952;
     color: #aaadbe;
+    font-weight: 700;
+    font-size: 18px;
     border-radius: 30px;
     border-style: none;
     padding: 0 20px;
     width: 30vw;
+    height: 5dvh;
+}
+
+.userAction {
+    display: none;
+    position: absolute;
+    top: 110%;
+    right: 5px;
+    width: 20%;
+    background-color: #1a1b28;
+    border-radius: 8px;
+    padding: 20px;
+}
+
+.sideUser:hover a {
+    opacity: 0.5;
+}
+
+.content {
+    display: flex;
+    height: calc(100dvh - 70px);
 }
 
 section {
@@ -52,12 +214,505 @@ a {
     margin: 20px 0 50px 0;
 }
 
-.games {
-    display: grid;
-    grid-template-columns: repeat(6, 1fr);
+.title p {
+    color: #aaadbe;
+}
+
+.game {
+    display: flex;
+    gap: 16px;
+    flex-wrap: wrap;
+}
+
+.imageGame {
+    width: 200px;
+    cursor: pointer;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+}
+
+.imageGame img {
+    width: 175px;
+    height: 175px;
+    border-radius: 8px;
+}
+
+.imageGame h4 {
+    margin-top: 8px;
+    margin-left: -20px;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.imageGame img:hover {
+    outline: 2px solid #6842ff;
+}
+
+.login-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    height: 100dvh;
+}
+
+.login-html {
+    width: 50%;
+    padding: 40px 32px;
+    background-color: #1a1b28;
+    border: 1px solid grey;
+    border-radius: 16px;
+}
+
+.signup-html {
+    display: none;
+    width: 50%;
+    padding: 40px 32px;
+    background-color: #1a1b28;
+    border: 1px solid grey;
+    border-radius: 16px;
+}
+
+.backIndex {
+    display: block;
+    text-align: start;
+    font-size: 16px;
+}
+
+.backIndex:hover {
+    color: gray;
+}
+
+.textLogin {
+    margin-bottom: 20px;
+}
+
+.inputBtn {
+    display: block;
+    width: 70%;
+    height: 48px;
+    margin: 30px auto;
+    padding: 14px 18px;
+    border-radius: 12px;
+    background-color: #1a1b28;
+    color: white;
+    border: 1px solid grey;
+    font-size: 18px;
+}
+
+.postLogin {
+    margin-bottom: 20px;
+    height: 48px;
+    width: 70%;
+    font-weight: 600;
+    border-radius: 50px;
+    background: #6842ff;
+    border: none;
+    color: white;
+}
+
+.postSignup {
+    margin-bottom: 20px;
+    height: 48px;
+    width: 70%;
+    font-weight: 600;
+    border-radius: 50px;
+    background: #6842ff;
+    border: none;
+    color: white;
+}
+
+.textSignup {
+    margin-top: 20px;
+}
+
+#signupBtn {
+    font-size: 16px;
+    font-weight: 1000;
+}
+
+
+#signupBtn:hover {
+    text-decoration: underline;
+}
+
+#loginBtn {
+    font-size: 16px;
+    font-weight: 1000;
+}
+
+
+#loginBtn:hover {
+    text-decoration: underline;
+}
+
+.form {
+    background-color: #1a1b28;
+    flex: 1;
+    margin: 20px;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+.formTitle {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 20px;
+}
+
+.addForm {
+    border-radius: 8px;
+    border: none;
+    padding: 15px;
+    font-weight: 600;
+}
+
+.addForm:hover {
+    opacity: 0.8;
+}
+
+table {
+    width: 100%;
+    padding: 20px;
+    border-collapse: collapse;
+}
+
+th,
+tr,
+td {
+    text-align: start;
+    border-bottom: 1px solid grey;
+    padding: 20px 0;
+    max-width: 200px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+th:last-child,
+td:last-child {
+    text-align: center;
+}
+
+th:nth-last-child(2),
+td:nth-last-child(2) {
+    padding-left: 30px;
+}
+
+.manaDes {
+    margin-bottom: 30px;
+}
+
+.formData label,
+input {
+    display: block;
+}
+
+.formData label {
+    margin-bottom: 10px;
+}
+
+.formData input {
+    background-color: #373952;
+    border-radius: 8px;
+    border: none;
+    margin-bottom: 30px;
+    padding: 10px;
+    width: 100%;
+}
+
+.formData button {
+    border-radius: 8px;
+    border: none;
+    padding: 15px;
+    font-weight: 600;
+}
+
+.btnAddForm {
+    background-color: #6842ff;
+    color: white;
+}
+
+.btnEditForm {
+    background-color: #6842ff;
+    color: white;
+}
+
+#categoryList {
+    background-color: #373952;
+    padding: 10px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+}
+
+.cateData {
+    display: flex;
+    justify-content: space-between;
+}
+
+.categoryCheckbox {
+    width: auto !important;
+    margin-bottom: 0 !important;
+}
+
+#gameActive {
+    background-color: #373952;
+    color: white;
+    display: block;
+    margin-bottom: 30px;
+    padding-left: 5px;
+    width: 100%;
+    height: 40px;
+    border-radius: 8px;
+}
+
+.hidden {
+    display: none;
+}
+
+.visible {
+    display: block;
+}
+
+@media (max-width: 768px) {
+    button {
+        width: 10vw;
+        height: 5dvh;
+    }
+
+    aside {
+        padding: 10px;
+        font-size: 14px;
+    }
+
+    .iconBar {
+        margin-right: 5px;
+    }
+
+    section {
+        padding: 0 10px;
+    }
+}
+
+@media (max-width: 425px) {
+    #searchBtn {
+        display: none;
+    }
+
+    #searchIcon {
+        display: inline-block;
+    }
+
+    button {
+        width: 20vw;
+        height: 4dvh;
+        font-size: 14px;
+    }
+
+    aside {
+        padding: 5px;
+        font-size: 12px;
+    }
+
+    aside a {
+        font-size: 12px;
+    }
+
+    .iconBar {
+        margin-right: 5px;
+    }
+
+    #gameFrame.collapse {
+        width: calc(100vw - 46px);
+    }
+}
+
+/* ========================= */
+/* GAME DETAIL */
+/* ========================= */
+
+.game-header {
+    display: flex;
+    gap: 25px;
+    align-items: flex-start;
+}
+
+.detail-avatar {
+    width: 220px;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+.game-meta {
+    flex: 1;
+}
+
+.game-meta h1 {
+    margin-bottom: 10px;
+}
+
+.game-stats {
+    margin: 10px 0;
+    font-size: 14px;
+    color: #666;
+}
+
+.reaction {
+    margin: 15px 0;
+    display: flex;
     gap: 10px;
 }
 
-#imageGame:hover {
-    border: 2px solid #6842ff;
+.reaction-btn {
+    padding: 8px 15px;
+    border-radius: 20px;
+    border: none;
+    cursor: pointer;
+    font-weight: 600;
+    transition: 0.2s ease;
+}
+
+.like-btn {
+    background: #e8f5e9;
+    color: #2e7d32;
+}
+
+.dislike-btn {
+    background: #ffebee;
+    color: #c62828;
+}
+
+.reaction-btn:hover {
+    transform: scale(1.05);
+}
+
+.active-like {
+    background: #4caf50 !important;
+    color: white !important;
+}
+
+.active-dislike {
+    background: #e53935 !important;
+    color: white !important;
+}
+
+.play-btn {
+    padding: 12px 25px;
+    border-radius: 25px;
+    border: none;
+    background: #6842ff;
+    color: white;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.divider {
+    margin: 25px 0;
+    border: none;
+    border-top: 1px solid #ddd;
+}
+
+/* ========================= */
+/* COMMENT SECTION */
+/* ========================= */
+
+.comment-section h3 {
+    margin-bottom: 15px;
+}
+
+.comment-list {
+    margin-bottom: 20px;
+}
+
+.comment-item {
+    background: #28293d;
+    padding: 12px;
+    border-radius: 8px;
+    margin-bottom: 10px;
+}
+
+.comment-item strong {
+    font-size: 14px;
+}
+
+.comment-item p {
+    margin: 5px 0;
+}
+
+.comment-item button {
+    margin-right: 8px;
+    padding: 5px 10px;
+    font-size: 12px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    background: #eee;
+    transition: 0.2s ease;
+}
+
+.comment-item button:hover {
+    background: #ddd;
+}
+
+.comment-form textarea {
+    width: 100%;
+    height: 80px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    padding: 10px;
+    resize: none;
+    margin-bottom: 10px;
+}
+
+.comment-form button {
+    padding: 8px 15px;
+    border-radius: 20px;
+    border: none;
+    background: #4caf50;
+    color: white;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.comment-form button:hover {
+    background: #388e3c;
+}
+
+.comment-actions {
+    margin-top: 8px;
+}
+
+.edit-textarea {
+    width: 100%;
+    background: #373952;
+    border: none;
+    border-radius: 6px;
+    padding: 8px;
+    color: white;
+    margin: 5px 0;
+    resize: none;
+}
+
+.save-btn {
+    background: #4caf50;
+    color: white;
+    border-radius: 5px;
+    padding: 5px 10px;
+    border: none;
+    cursor: pointer;
+    margin-right: 5px;
+}
+
+.cancel-btn {
+    background: #f44336;
+    color: white;
+    border-radius: 5px;
+    padding: 5px 10px;
+    border: none;
+    cursor: pointer;
 }

@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Game List</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body>
+    <div class="container">
+        <header>
+            <nav>
+                <div class="firstNav">
+                    <i class="fa-solid fa-bars" id="barIcon"></i>
+                    <a href="index.html">
+                        <img src="https://www.crazygames.com/images/logo/logo-ziggy.svg" alt="" class="imgLogo">
+                    </a>
+                    <a href="index.html" class="sideText">
+                        <img src="https://www.crazygames.com/images/logo/logo-text.svg" alt="" class="textLogo">
+                    </a>
+                </div>
+                <div class="endNav">
+                    <i class="fa-solid fa-magnifying-glass" id="searchIcon"></i>
+                    <button class="loginIndex" id="loginUser">
+                        <a href="login.html" id="loginText">Log in</a>
+                    </button>
+                </div>
+            </nav>
+
+            <div class="userAction" id="userAction">
+                <div class="sideUser">
+                    <i class="fa-solid fa-file"></i>
+                    <a href="game.html">Game management</a>
+                </div>
+                <div class="sideUser">
+                    <i class="fa-solid fa-arrow-right-from-bracket"></i>
+                    <a href="#" onclick="logout()">Log out</a>
+                </div>
+            </div>
+        </header>
+
+        <div class="content">
+            <aside>
+                <div class="sideItem">
+                    <i class="fa-solid fa-gamepad iconBar"></i>
+                    <a href="game.html" class="sideText">Game</a>
+                </div>
+                <div class="sideItem">
+                    <i class="fa-solid fa-table-cells-large iconBar"></i>
+                    <a href="category.html" class="sideText">Category</a>
+                </div>
+            </aside>
+
+            <div class="form readData" id="gameRead">
+                <div class="formTitle">
+                    <h3>Game List</h3>
+                    <button id="addGame" class="addForm">+ Add Games</button>
+                </div>
+                <table id="gameTable">
+                    <tr>
+                        <th>Name</th>
+                        <th>Description</th>
+                        <th>Avatar</th>
+                        <th>Active</th>
+                        <th>Action</th>
+                    </tr>
+                </table>
+            </div>
+
+            <div class="form hidden" id="gameMana">
+                <h3 class="manaDes createData">Create game</h3>
+                <h3 class="manaDes updateData">Edit game</h3>
+                <div class="formData" id="formGame">
+                    <label for="">Game Name:</label>
+                    <input type="text" placeholder="Game Name" name="name" id="gameName">
+                    <label for="">Game Description:</label>
+                    <input type="text" placeholder="Game Description" name="description" id="gameDescription">
+                    <label for="">Game Folder:</label>
+                    <small id="currentFolder"></small>
+                    <input type="file" name="folder" id="gameFolder">
+                    <label for="">Game Avatar:</label>
+                    <input type="text" placeholder="Game Avatar" name="avatar" id="gameAvatar">
+                    <label for="">Category:</label>
+                    <div id="categoryList"></div>
+                    <label for="">Game Active:</label>
+                    <select name="" id="gameActive">
+                        <option value="true">True</option>
+                        <option value="false">False</option>
+                    </select>
+                    <a href="game.html">
+                        <button type="button">Back</button>
+                    </a>
+                    <button type="submit" id="btnAddGame" class="btnAddForm">Create</button>
+                    <button type="submit" id="btnEditGame" class="btnEditForm">Edit</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
